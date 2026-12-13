@@ -1,1 +1,0 @@
-# cyberx-alpha-challenge
